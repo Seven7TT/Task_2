@@ -1,8 +1,8 @@
 package tests;
 
-import apiStellarBurgers.CreateOrder;
-import apiStellarBurgers.CreateUser;
-import apiStellarBurgers.LoginUser;
+import apistellarburgers.CreateOrder;
+import apistellarburgers.CreateUser;
+import apistellarburgers.LoginUser;
 import constant.Base;
 import io.restassured.response.Response;
 import org.junit.jupiter.api.AfterEach;

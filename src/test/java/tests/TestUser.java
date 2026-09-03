@@ -1,21 +1,17 @@
 package tests;
 
-import apiStellarBurgers.CreateUser;
-import apiStellarBurgers.LoginUser;
+import apistellarburgers.CreateUser;
+import apistellarburgers.LoginUser;
 import constant.Base;
-import io.restassured.RestAssured;
 import io.restassured.response.Response;
-import org.codehaus.groovy.ast.stmt.BreakStatement;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import steps.User;
 
-import java.net.URL;
 import java.util.UUID;
 
-import static constant.Url.BASE_URL;
 import static org.hamcrest.Matchers.equalTo;
 import static org.hamcrest.Matchers.is;
 

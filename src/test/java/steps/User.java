@@ -1,9 +1,8 @@
 package steps;
 
-import apiStellarBurgers.CreateUser;
-import apiStellarBurgers.LoginUser;
-import apiStellarBurgers.UpdateUser;
-import constant.Endpoints;
+import apistellarburgers.CreateUser;
+import apistellarburgers.LoginUser;
+import apistellarburgers.UpdateUser;
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
 

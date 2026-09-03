@@ -1,4 +1,4 @@
-package apiStellarBurgers;
+package apistellarburgers;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
@@ -10,8 +10,9 @@ import lombok.Setter;
 @AllArgsConstructor
 @NoArgsConstructor
 
-public class LoginUser {
+public class CreateUser {
 
     private String email;
     private String password;
+    private String name;
 }

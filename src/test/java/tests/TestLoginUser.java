@@ -1,7 +1,7 @@
 package tests;
 
-import apiStellarBurgers.CreateUser;
-import apiStellarBurgers.LoginUser;
+import apistellarburgers.CreateUser;
+import apistellarburgers.LoginUser;
 import constant.Base;
 import io.restassured.response.Response;
 import org.junit.jupiter.api.AfterEach;
@@ -10,7 +10,6 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 import steps.User;
 
-import java.security.PublicKey;
 import java.util.UUID;
 
 import static org.hamcrest.Matchers.equalTo;

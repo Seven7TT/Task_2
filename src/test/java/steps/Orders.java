@@ -1,6 +1,6 @@
 package steps;
 
-import apiStellarBurgers.CreateOrder;
+import apistellarburgers.CreateOrder;
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
 
